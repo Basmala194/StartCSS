@@ -1,0 +1,280 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ddc0f6;
+    color: #000000;
+}
+
+
+/*------------------------------------*/
+header {
+    background-color: #8b5fbf;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.navv {
+    background-color: #c69af2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    margin-top: 10px;
+    width: 30%;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navv nav a {
+    color: white;
+    margin: 10px;
+    font-weight: bold;
+    padding: 10px ;
+    text-decoration: none;
+}
+
+.navv nav a:hover {
+    background-color: rgba(192, 138, 198, 0.429);
+    color: #ffffff;
+    border-radius: 15px;
+}
+
+
+/*------------------------------------*/
+
+.Bas{
+    background-color: #8b5fbf;
+    width: 60%;
+    display: flex;
+    margin: 20px auto; 
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.253);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+/*------------------------------------*/
+
+.Contact{
+    color: #ffffff;
+    text-align: center;
+    background-color: #c69af2;
+    width: 90%;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 20px;
+}
+
+.FirstLast{
+    margin: 0 auto;
+    margin-bottom: 20px;
+    width: 90%;
+    text-align: center;
+    background-color:#dbb2f2 ;
+    padding: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Contact label {
+    font-weight: bold;
+    align-items: center;
+}
+
+.Contact input{
+    background-color: #ffffffbc;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbcbcb;
+    width: 90%;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.Contact textarea {
+    background-color: #ffffffbc;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbcbcb;
+    width: 90%;
+    font-size: 18px;
+    height: 150px;
+}
+
+.Contact input[type="submit"] {
+    background-color: #8a3ab9c8;
+    color: white;
+    width: 30%;
+    padding: 15px;
+}
+
+.Contact input[type="submit"]:hover {
+    background-color: #6f2ea2;
+}
+
+
+/*------------------------------------*/
+.Product{
+    color: #ffffff;
+    text-align: center;
+    background-color: #c69af2;
+    width: 90%;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.SecondLast{
+    color: #000000;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    width: 90%;
+    text-align: center;
+    background-color:#dbb2f2 ;
+    padding: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.Product table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+}
+
+.Product th{
+    background-color: #a46de2;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.Product td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+
+/*------------------------------------*/
+.Blog {
+    text-align: center;
+    background-color: #c69af2;
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+.Blog img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.Blog a {
+    color: #8a3ab9;
+    text-decoration: underline;
+}
+
+
+/*--------------*/
+.ThirdMiddle{
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 90%;
+    color: #867f88;
+    background-color: #dbb2f2;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.24);
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.Third1 {
+    background-color: #ecd7f8;
+    text-align: center;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.24);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.Third2 {
+    margin: 20px;
+    background-color: #ecd7f8;
+    text-align: center;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.24);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.Third3 {
+    background-color: #ecd7f8;
+    text-align: center;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.24);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.Third4 {
+    background-color: #ecd7f8;
+    text-align: center;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.24);
+    padding-left: 20px;
+    padding-right: 20px;
+}
